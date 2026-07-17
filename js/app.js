@@ -2,7 +2,6 @@
 
 const GEOCODING_URL = 'https://geocoding-api.open-meteo.com/v1/search';
 const FORECAST_URL = 'https://api.open-meteo.com/v1/forecast';
-
 const form = document.getElementById('weather-form');
 const cityInput = document.getElementById('city-input');
 const cityError = document.getElementById('city-error');
@@ -19,9 +18,8 @@ const weatherIconEl = document.getElementById('weather-icon');
 const weatherStatusEl = document.getElementById('weather-status');
 const windSpeedEl = document.getElementById('wind-speed');
 const gaugeArc = document.getElementById('gauge-arc');
-
 const quickAccessButtons = document.querySelectorAll('.chip');
-
+// Fonction pour interpreter le code meteo
 const GAUGE_CIRCUMFERENCE = 515;
 
 function decodeWeatherCode(code) {
